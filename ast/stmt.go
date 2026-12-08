@@ -23,8 +23,6 @@ type LocalAssignStmt struct {
 
 	Names []string
 	Exprs []Expr
-
-	LocalFunction bool
 }
 
 type FuncCallStmt struct {
